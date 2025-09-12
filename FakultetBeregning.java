@@ -1,3 +1,5 @@
+//Oppgave O3
+
 import java.util.Scanner;
 
 public class FakultetBeregning {
