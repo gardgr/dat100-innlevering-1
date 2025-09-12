@@ -1,3 +1,4 @@
+//Oppgave O2b
 import java.util.Scanner;
 
 public class KarakterVurderingFlereStudenter {
