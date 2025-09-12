@@ -1,3 +1,5 @@
+//oppgave O2c
+
 import java.util.Scanner;
 
 public class KarakterVurderingFlereStudenter {
