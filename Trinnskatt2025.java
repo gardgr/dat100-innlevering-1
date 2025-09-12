@@ -1,3 +1,5 @@
+//oppgave O1
+
 import java.util.Scanner;
 
 public class Trinnskatt2025 {
