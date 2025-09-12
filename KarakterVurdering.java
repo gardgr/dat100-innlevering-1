@@ -1,3 +1,5 @@
+//Oppgave O2a
+
 import java.util.Scanner;
 
 public class KarakterVurdering {
